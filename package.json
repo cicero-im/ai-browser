@@ -52,7 +52,7 @@
     "json-schema": "^0.4.0",
     "lodash": "^4.17.21",
     "microsoft-cognitiveservices-speech-sdk": "^1.45.0",
-    "next": "15.4.8",
+    "next": "15.5.14",
     "react": "19.1.2",
     "react-dom": "19.1.2",
     "react-i18next": "^16.2.3",
